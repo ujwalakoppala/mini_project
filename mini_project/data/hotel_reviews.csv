@@ -1,0 +1,101 @@
+review_id,hotel_branch,stay_month,rating,review_text
+REV001,Hyderabad,January,1,The room was dirty and housekeeping did not clean it properly.
+REV002,Bangalore,February,1,The reception staff was rude and check-in took too long.
+REV003,Chennai,March,1,The food was cold and breakfast quality was poor.
+REV004,Mumbai,April,1,The air conditioner was not working and the room was too hot.
+REV005,Delhi,May,1,I was charged twice for the same booking.
+REV006,Hyderabad,June,3,The bathroom was not cleaned and towels were missing.
+REV007,Bangalore,July,5,The front desk staff was helpful and check-in was smooth.
+REV008,Chennai,August,5,Excellent food and friendly restaurant staff.
+REV009,Mumbai,September,5,The room was clean and comfortable. Great experience.
+REV010,Delhi,October,5,The hotel was wonderful and everything was perfect.
+REV011,Hyderabad,November,1,The WiFi was not working and the television was broken.
+REV012,Bangalore,December,1,The bill included extra charges that were not explained.
+REV013,Chennai,January,1,Room service was delayed and the staff was unhelpful.
+REV014,Mumbai,February,1,The bed sheets were dirty and the bathroom had a bad smell.
+REV015,Delhi,March,3,The receptionist was helpful but the check-in process was slow.
+REV016,Hyderabad,April,1,The dinner was tasteless and the food arrived cold.
+REV017,Bangalore,May,1,The shower was leaking and the bathroom tap was broken.
+REV018,Chennai,June,1,I had a billing issue and the refund was not processed.
+REV019,Mumbai,July,3,The housekeeping team ignored my cleaning request.
+REV020,Delhi,August,5,The staff was polite and the hotel was very comfortable.
+REV021,Hyderabad,September,1,"The room was dirty, food was cold, AC was broken, staff was rude, and I was overcharged."
+REV022,Bangalore,October,5,Breakfast was delicious and the room was excellent.
+REV023,Chennai,November,1,The lift was not working properly and maintenance was poor.
+REV024,Mumbai,December,3,The receptionist gave incorrect information about my booking.
+REV025,Delhi,January,5,The room service was excellent and the staff was friendly.
+REV026,Hyderabad,February,1,The room was dirty and housekeeping did not clean it properly.
+REV027,Bangalore,March,1,The reception staff was rude and check-in took too long.
+REV028,Chennai,April,1,The food was cold and breakfast quality was poor.
+REV029,Mumbai,May,1,The air conditioner was not working and the room was too hot.
+REV030,Delhi,June,1,I was charged twice for the same booking.
+REV031,Hyderabad,July,3,The bathroom was not cleaned and towels were missing.
+REV032,Bangalore,August,5,The front desk staff was helpful and check-in was smooth.
+REV033,Chennai,September,5,Excellent food and friendly restaurant staff.
+REV034,Mumbai,October,5,The room was clean and comfortable. Great experience.
+REV035,Delhi,November,5,The hotel was wonderful and everything was perfect.
+REV036,Hyderabad,December,1,The WiFi was not working and the television was broken.
+REV037,Bangalore,January,1,The bill included extra charges that were not explained.
+REV038,Chennai,February,1,Room service was delayed and the staff was unhelpful.
+REV039,Mumbai,March,1,The bed sheets were dirty and the bathroom had a bad smell.
+REV040,Delhi,April,3,The receptionist was helpful but the check-in process was slow.
+REV041,Hyderabad,May,1,The dinner was tasteless and the food arrived cold.
+REV042,Bangalore,June,1,The shower was leaking and the bathroom tap was broken.
+REV043,Chennai,July,1,I had a billing issue and the refund was not processed.
+REV044,Mumbai,August,3,The housekeeping team ignored my cleaning request.
+REV045,Delhi,September,5,The staff was polite and the hotel was very comfortable.
+REV046,Hyderabad,October,1,"The room was dirty, food was cold, AC was broken, staff was rude, and I was overcharged."
+REV047,Bangalore,November,5,Breakfast was delicious and the room was excellent.
+REV048,Chennai,December,1,The lift was not working properly and maintenance was poor.
+REV049,Mumbai,January,3,The receptionist gave incorrect information about my booking.
+REV050,Delhi,February,5,The room service was excellent and the staff was friendly.
+REV051,Hyderabad,March,1,The room was dirty and housekeeping did not clean it properly.
+REV052,Bangalore,April,1,The reception staff was rude and check-in took too long.
+REV053,Chennai,May,1,The food was cold and breakfast quality was poor.
+REV054,Mumbai,June,1,The air conditioner was not working and the room was too hot.
+REV055,Delhi,July,1,I was charged twice for the same booking.
+REV056,Hyderabad,August,3,The bathroom was not cleaned and towels were missing.
+REV057,Bangalore,September,5,The front desk staff was helpful and check-in was smooth.
+REV058,Chennai,October,5,Excellent food and friendly restaurant staff.
+REV059,Mumbai,November,5,The room was clean and comfortable. Great experience.
+REV060,Delhi,December,5,The hotel was wonderful and everything was perfect.
+REV061,Hyderabad,January,1,The WiFi was not working and the television was broken.
+REV062,Bangalore,February,1,The bill included extra charges that were not explained.
+REV063,Chennai,March,1,Room service was delayed and the staff was unhelpful.
+REV064,Mumbai,April,1,The bed sheets were dirty and the bathroom had a bad smell.
+REV065,Delhi,May,3,The receptionist was helpful but the check-in process was slow.
+REV066,Hyderabad,June,1,The dinner was tasteless and the food arrived cold.
+REV067,Bangalore,July,1,The shower was leaking and the bathroom tap was broken.
+REV068,Chennai,August,1,I had a billing issue and the refund was not processed.
+REV069,Mumbai,September,3,The housekeeping team ignored my cleaning request.
+REV070,Delhi,October,5,The staff was polite and the hotel was very comfortable.
+REV071,Hyderabad,November,1,"The room was dirty, food was cold, AC was broken, staff was rude, and I was overcharged."
+REV072,Bangalore,December,5,Breakfast was delicious and the room was excellent.
+REV073,Chennai,January,1,The lift was not working properly and maintenance was poor.
+REV074,Mumbai,February,3,The receptionist gave incorrect information about my booking.
+REV075,Delhi,March,5,The room service was excellent and the staff was friendly.
+REV076,Hyderabad,April,1,The room was dirty and housekeeping did not clean it properly.
+REV077,Bangalore,May,1,The reception staff was rude and check-in took too long.
+REV078,Chennai,June,1,The food was cold and breakfast quality was poor.
+REV079,Mumbai,July,1,The air conditioner was not working and the room was too hot.
+REV080,Delhi,August,1,I was charged twice for the same booking.
+REV081,Hyderabad,September,3,The bathroom was not cleaned and towels were missing.
+REV082,Bangalore,October,5,The front desk staff was helpful and check-in was smooth.
+REV083,Chennai,November,5,Excellent food and friendly restaurant staff.
+REV084,Mumbai,December,5,The room was clean and comfortable. Great experience.
+REV085,Delhi,January,5,The hotel was wonderful and everything was perfect.
+REV086,Hyderabad,February,1,The WiFi was not working and the television was broken.
+REV087,Bangalore,March,1,The bill included extra charges that were not explained.
+REV088,Chennai,April,1,Room service was delayed and the staff was unhelpful.
+REV089,Mumbai,May,1,The bed sheets were dirty and the bathroom had a bad smell.
+REV090,Delhi,June,3,The receptionist was helpful but the check-in process was slow.
+REV091,Hyderabad,July,1,The dinner was tasteless and the food arrived cold.
+REV092,Bangalore,August,1,The shower was leaking and the bathroom tap was broken.
+REV093,Chennai,September,1,I had a billing issue and the refund was not processed.
+REV094,Mumbai,October,3,The housekeeping team ignored my cleaning request.
+REV095,Delhi,November,5,The staff was polite and the hotel was very comfortable.
+REV096,Hyderabad,December,1,"The room was dirty, food was cold, AC was broken, staff was rude, and I was overcharged."
+REV097,Bangalore,January,5,Breakfast was delicious and the room was excellent.
+REV098,Chennai,February,1,The lift was not working properly and maintenance was poor.
+REV099,Mumbai,March,3,The receptionist gave incorrect information about my booking.
+REV100,Delhi,April,5,The room service was excellent and the staff was friendly.
